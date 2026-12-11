@@ -59,6 +59,9 @@ printf "%-24s %s\n" "Shell:" "${SHELL:-unknown}"
 section "Disk Capacity (/)"
 df -h / | awk 'NR==1 || NR==2 {print}'
 
+section "Graphics & Display (Non-Personal)"
+system_profiler SPDisplaysDataType 2>/dev/null | grep -E "Chipset Model|VRAM|Metal Support|Reims Display|Resolution|UI Looks like" || echo "Unable to query display profile"
+
 section "Command Line Tools & Git"
 if xcode_path=$(xcode-select -p 2>/dev/null); then
   printf "%-24s %s\n" "Command Line Tools:" "$xcode_path"
