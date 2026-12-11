@@ -1,7 +1,7 @@
-```markdown
-# 🖥 VMware Tools & Add-ons
+# VMware Tools & Add-ons
 
-- [VMware Workstation Pro 17.6.4 (Windows)](https://customerconnect.vmware.com/en/downloads/info/slug/desktop_end_user_computing/vmware_workstation_pro/17_0)
-- [VMware Tools (for macOS guest)](https://github.com/paolo-projects/auto-unlocker)
-- [Unlocker for macOS on VMware](https://github.com/paolo-projects/auto-unlocker/releases)
-```
+> **Status:** Historical Reference (v1.0) — Preserved from earlier Windows-hosted VMware macOS guest experiments. URLs have not been live-verified.
+
+- [VMware Workstation Pro 17 (Windows)](https://customerconnect.vmware.com/en/downloads/info/slug/desktop_end_user_computing/vmware_workstation_pro/17_0) — *Note: Broadcom migrated VMware downloads; this legacy URL may redirect or require login.*
+- [Auto-Unlocker Repository](https://github.com/paolo-projects/auto-unlocker)
+- [Auto-Unlocker Releases](https://github.com/paolo-projects/auto-unlocker/releases)
