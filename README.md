@@ -249,6 +249,6 @@ See [`docs/windows/diva-environment.md`](./docs/windows/diva-environment.md) for
 - **Read-Only Safety:** Audit scripts never run `sudo`, modify SIP/Gatekeeper, or alter system files.
 - **License:** Repository documentation and scripts are licensed under [MIT](./LICENSE). Upstream virtualization tools ([Reims-Go](https://github.com/Nwflower/Reims-Go) / [reims-vgpu](https://github.com/steelbrain/reims-vgpu)) remain under their respective upstream licenses.
 
-- <div align="center">
-<b>Made by Sutirtha with ❤️‍🔥</b>
+<div align="center">
+  <b>Made by Sutirtha with ❤️‍🔥</b>
 </div>
